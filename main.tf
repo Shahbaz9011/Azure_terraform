@@ -16,13 +16,18 @@ provider "azurerm" {
 # -------------------------------
 # VARIABLES
 # -------------------------------
-variable "ssh_public_key" {}
+
 
 # -------------------------------
 # RESOURCE GROUP
 # -------------------------------
 resource "azurerm_resource_group" "rg" {
   name     = "myResourceGroup"
+  location = "Central India"
+}
+
+resource "azurerm_resource_group" "rg" {
+  name     = "myResourceGroup1"
   location = "Central India"
 }
 
