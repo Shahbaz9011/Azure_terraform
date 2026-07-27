@@ -27,7 +27,7 @@ resource "azurerm_resource_group" "rg" {
 }
 
 resource "azurerm_resource_group" "rg" {
-  name     = "myResourceGroup11"
+  name     = "myResourceGroup112222"
   location = "Central India"
 }
 
