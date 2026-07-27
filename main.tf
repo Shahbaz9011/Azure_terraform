@@ -22,12 +22,12 @@ provider "azurerm" {
 # RESOURCE GROUP
 # -------------------------------
 resource "azurerm_resource_group" "rg" {
-  name     = "myResourceGroup"
+  name     = "myResourceGroup1122"
   location = "Central India"
 }
 
 resource "azurerm_resource_group" "rg" {
-  name     = "myResourceGroup1"
+  name     = "myResourceGroup11"
   location = "Central India"
 }
 
